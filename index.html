@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+    <ul class="navmenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Cebu Tour</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+    </ul>
+</header>
+
+<section class="hero" id="home">
+    <img src="images/me.jpg" alt="My Photo">
+    <div class="hero-text">
+        <h2>Hello, I'm Aljun</h2>
+        <p>
+            I am a student who enjoys learning technology and building simple projects.
+            I like playing Dota 2 with my friends and strangers in lobby.
+        </p>
+        <a href="#about" class="btn">Learn More</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am passionate about technology, problem-solving, and continuous learning.
+            This portfolio showcases my experiences, hobbies, and achievements.
+        </p>
+    </div>
+</section>
+
+<section id="gallery" class="cebu-section">
+    <h2 class="section-title">Cebu Tour Documentation</h2>
+    <p class="cebu-desc">
+        This Cebu tour helped me grow more independent and confident.
+        Below are my tour photos, journal pages, and certificate.
+    </p>
+
+    <h3>Cebu Tour Photos</h3>
+    <div class="gallery">
+        <img src="images/cebu1.jpg" alt="Cebu Photo 1" onclick="openModal(this)">
+        <img src="images/cebu2.jpg" alt="Cebu Photo 2" onclick="openModal(this)">
+        <img src="images/cebu3.jpg" alt="Cebu Photo 3" onclick="openModal(this)">
+    </div>
+
+    <h3>Journal Pages</h3>
+    <div class="gallery">
+        <img src="images/journal1.jpg" alt="Journal Page 1" class="journal-img" onclick="openModal(this)">
+        <img src="images/journal2.jpg" alt="Journal Page 2" class="journal-img" onclick="openModal(this)">
+        <img src="images/journal3.jpg" alt="Journal Page 3" class="journal-img" onclick="openModal(this)">
+    </div>
+
+    <h3>Certificate</h3>
+    <div class="certificate-wrapper">
+        <img src="images/cert1.jpg" alt="Cebu Tour Certificate" class="certificate-img" onclick="openModal(this)">
+    </div>
+</section>
+
+<section id="hobbies">
+    <h2 class="section-title">Hobbies</h2>
+    <div class="card">
+        <p>
+            I enjoy playing Dota 2 with my friends. My favorite heroes are Lina,
+            Outworld Devourer, and Phantom Assassin. Playing helps me improve focus
+            and decision-making.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Aljun | Portfolio</p>
+</footer>
+
+<!-- IMAGE MODAL -->
+<div id="image-modal" class="modal" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="modal-content" id="full-image">
+    <div id="caption"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
